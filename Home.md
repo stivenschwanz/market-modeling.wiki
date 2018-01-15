@@ -12,4 +12,8 @@ Is not clear whether the  and its parameters imposes a limited on how fast an as
 * Provide a simplified top-down model of exchange.
 * Understand how the market micro-structure affects the price evolution of an asset a given a sequence of limited and unlimited orders.
 
+# Market Modeling
+
+![Market Overview]( market-modeling/market.png )
+
 
