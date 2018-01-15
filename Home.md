@@ -8,7 +8,7 @@ An exchange acts as a broker by allowing its users to exchange financial assets.
 
 The broker implements several trading mechanisms (e.g. order types, order books) and adopts a set of parameters (e.g. order fees).
 
-However, is not clear whether these mechanisms/parameters impose a limit on how fast an asset quotation can change over time or not. 
+However, is not clear whether these mechanisms/parameters impose or not a limit on how fast an asset quotation can change over time. 
 
 ## Major Objectives
 * Provide a simplified top-down model of a fictitious market exchange.
