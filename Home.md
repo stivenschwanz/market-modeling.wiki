@@ -1,4 +1,4 @@
-Welcome to the market-modeling wiki!
+Welcome to the project wiki! (draft revision)
 
 # Introduction
 In this study we'll simulate the market evolution by statistically modelling the market players' behaviour (i.e. how they generate their orders).
