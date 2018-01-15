@@ -14,6 +14,6 @@ Is not clear whether the  and its parameters imposes a limited on how fast an as
 
 # Market Modeling
 
-![Market Overview]( market-modeling/market.svg )
+![Market Overview]( https://github.com/stivenschwanz/market-modeling/blob/master/market.svg )
 
 
